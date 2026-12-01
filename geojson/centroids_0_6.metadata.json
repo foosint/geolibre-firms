@@ -1,10 +1,10 @@
 {
-  "features": 41,
-  "updated_at": "2026-12-01T07:41:56.898932+00:00",
+  "features": 36,
+  "updated_at": "2026-12-01T07:52:24.868760+00:00",
   "sources": {
     "MODIS_C6.1": {
       "status": "ok",
-      "features": 0
+      "features": 1
     },
     "SUOMI-NPP": {
       "status": "ok",
@@ -12,7 +12,7 @@
     },
     "NOAA-20": {
       "status": "ok",
-      "features": 27
+      "features": 21
     },
     "NOAA-21": {
       "status": "ok",
