@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:42:12.045532+00:00",
+  "generated_at": "2026-12-04T02:51:50.799350+00:00",
   "source": "NASA FIRMS",
   "region": "russia_asia",
   "date_span": "24h",
@@ -23,7 +23,7 @@
     },
     "NOAA-20": {
       "status": "ok",
-      "features": 14748
+      "features": 14732
     },
     "NOAA-21": {
       "status": "ok",
