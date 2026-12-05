@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "centroids_6_12.geojson",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "sensor": "NOAA-20", "description": "<b>Latitude: </b> 56.63873<br/> \n                    <b>Longitude: </b> 161.32042<br/> \n                    <b>Detection Time: </b> 2026-12-05 15:45 UTC<br/> \n                    <b>Sensor: </b> NOAA-20 VIIRS<br/>\n                    <b>Confidence: </b> Nominal<br/> \n                    <b>Day/Night: </b> Night<br/>\n                    <b>Scan: </b> 0.39 km<br/>\n                    <b>Track: </b> 0.36 km<br/>\n                    <b>FRP: </b> 6.75 MW<br/>\n                    <b>Brightness: </b> 326.76 K" }, "geometry": { "type": "Point", "coordinates": [ 161.32042, 56.63873 ] } }
+]
+}
