@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "centroids_0_6.geojson",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "sensor": "NOAA-21", "description": "<b>Latitude: </b> 52.36488<br/> \n                    <b>Longitude: </b> 32.46139<br/> \n                    <b>Detection Time: </b> 2026-12-06 10:49 UTC<br/> \n                    <b>Sensor: </b> NOAA-21 VIIRS<br/>\n                    <b>Confidence: </b> Nominal<br/> \n                    <b>Day/Night: </b> Day<br/>\n                    <b>Scan: </b> 0.45 km<br/>\n                    <b>Track: </b> 0.39 km<br/>\n                    <b>FRP: </b> 3.4 MW<br/>\n                    <b>Brightness: </b> 325.41 K" }, "geometry": { "type": "Point", "coordinates": [ 32.46139, 52.36488 ] } },
-{ "type": "Feature", "properties": { "sensor": "NOAA-21", "description": "<b>Latitude: </b> 52.36546<br/> \n                    <b>Longitude: </b> 32.46213<br/> \n                    <b>Detection Time: </b> 2026-12-06 10:49 UTC<br/> \n                    <b>Sensor: </b> NOAA-21 VIIRS<br/>\n                    <b>Confidence: </b> Nominal<br/> \n                    <b>Day/Night: </b> Day<br/>\n                    <b>Scan: </b> 0.45 km<br/>\n                    <b>Track: </b> 0.39 km<br/>\n                    <b>FRP: </b> 4.35 MW<br/>\n                    <b>Brightness: </b> 325.24 K" }, "geometry": { "type": "Point", "coordinates": [ 32.46213, 52.36546 ] } }
-]
-}
