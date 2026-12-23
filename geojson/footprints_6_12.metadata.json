@@ -1,6 +1,6 @@
 {
-  "features": 145,
-  "updated_at": "2026-12-23T08:22:20.565627+00:00",
+  "features": 85,
+  "updated_at": "2026-12-23T08:32:19.395837+00:00",
   "sources": {
     "MODIS_C6.1": {
       "status": "ok",
@@ -12,7 +12,7 @@
     },
     "NOAA-20": {
       "status": "ok",
-      "features": 95
+      "features": 35
     },
     "NOAA-21": {
       "status": "ok",
