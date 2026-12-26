@@ -1,10 +1,10 @@
 {
-  "features": 66,
-  "updated_at": "2026-12-26T02:21:57.954219+00:00",
+  "features": 67,
+  "updated_at": "2026-12-26T02:32:07.550342+00:00",
   "sources": {
     "MODIS_C6.1": {
       "status": "ok",
-      "features": 0
+      "features": 1
     },
     "SUOMI-NPP": {
       "status": "ok",
