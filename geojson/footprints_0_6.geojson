@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "footprints_0_6.geojson",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "sensor": "MODIS_C6.1", "description": "<b>Latitude: </b> 57.41558<br/> \n                    <b>Longitude: </b> 60.08376<br/> \n                    <b>Detection Time: </b> 2026-12-28 11:06 UTC<br/> \n                    <b>Sensor: </b> Aqua MODIS<br/>\n                    <b>Confidence [0-100%]: </b> 33%<br/> \n                    <b>Day/Night: </b> Day<br/>\n                    <b>Scan: </b> 1.01 km<br/>\n                    <b>Track: </b> 1 km<br/>\n                    <b>FRP: </b> 10.4 MW<br/>\n                    <b>Brightness: </b> 300.75 K" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 60.07542, 57.42007 ], [ 60.0921, 57.42007 ], [ 60.0921, 57.41109 ], [ 60.07542, 57.41109 ], [ 60.07542, 57.42007 ] ] ] } },
-{ "type": "Feature", "properties": { "sensor": "MODIS_C6.1", "description": "<b>Latitude: </b> 57.41785<br/> \n                    <b>Longitude: </b> 60.09978<br/> \n                    <b>Detection Time: </b> 2026-12-28 11:06 UTC<br/> \n                    <b>Sensor: </b> Aqua MODIS<br/>\n                    <b>Confidence [0-100%]: </b> 77%<br/> \n                    <b>Day/Night: </b> Day<br/>\n                    <b>Scan: </b> 1.01 km<br/>\n                    <b>Track: </b> 1 km<br/>\n                    <b>FRP: </b> 15.66 MW<br/>\n                    <b>Brightness: </b> 309.25 K" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 60.09144, 57.42234 ], [ 60.10812, 57.42234 ], [ 60.10812, 57.41336 ], [ 60.09144, 57.41336 ], [ 60.09144, 57.42234 ] ] ] } }
-]
-}
