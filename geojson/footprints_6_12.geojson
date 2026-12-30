@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "footprints_6_12.geojson",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "sensor": "NOAA-20", "description": "<b>Latitude: </b> 46.63005<br/> \n                    <b>Longitude: </b> 142.91275<br/> \n                    <b>Detection Time: </b> 2026-12-30 16:22 UTC<br/> \n                    <b>Sensor: </b> NOAA-20 VIIRS<br/>\n                    <b>Confidence: </b> Nominal<br/> \n                    <b>Day/Night: </b> Night<br/>\n                    <b>Scan: </b> 0.45 km<br/>\n                    <b>Track: </b> 0.39 km<br/>\n                    <b>FRP: </b> 0.83 MW<br/>\n                    <b>Brightness: </b> 297.2 K" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 142.9103, 46.63173 ], [ 142.9152, 46.63173 ], [ 142.9152, 46.62837 ], [ 142.9103, 46.62837 ], [ 142.9103, 46.63173 ] ] ] } }
+]
+}
