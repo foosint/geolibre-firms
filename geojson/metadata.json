@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:52:17.870950+00:00",
+  "generated_at": "2026-12-30T00:02:21.900443+00:00",
   "source": "NASA FIRMS",
   "region": "russia_asia",
   "date_span": "24h",
@@ -15,7 +15,7 @@
   "sources": {
     "MODIS_C6.1": {
       "status": "ok",
-      "features": 804
+      "features": 808
     },
     "SUOMI-NPP": {
       "status": "ok",
@@ -23,7 +23,7 @@
     },
     "NOAA-20": {
       "status": "ok",
-      "features": 11428
+      "features": 10702
     },
     "NOAA-21": {
       "status": "ok",
