@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "footprints_0_6.geojson",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "sensor": "NOAA-21", "description": "<b>Latitude: </b> 42.73551<br/> \n                    <b>Longitude: </b> 133.04375<br/> \n                    <b>Detection Time: </b> 2026-12-31 16:45 UTC<br/> \n                    <b>Sensor: </b> NOAA-21 VIIRS<br/>\n                    <b>Confidence: </b> Nominal<br/> \n                    <b>Day/Night: </b> Night<br/>\n                    <b>Scan: </b> 0.47 km<br/>\n                    <b>Track: </b> 0.4 km<br/>\n                    <b>FRP: </b> 0.99 MW<br/>\n                    <b>Brightness: </b> 310.02 K" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 133.04146, 42.73719 ], [ 133.04604, 42.73719 ], [ 133.04604, 42.73383 ], [ 133.04146, 42.73383 ], [ 133.04146, 42.73719 ] ] ] } },
+{ "type": "Feature", "properties": { "sensor": "NOAA-21", "description": "<b>Latitude: </b> 63.8692<br/> \n                    <b>Longitude: </b> 122.70023<br/> \n                    <b>Detection Time: </b> 2026-12-31 16:43 UTC<br/> \n                    <b>Sensor: </b> NOAA-21 VIIRS<br/>\n                    <b>Confidence: </b> Nominal<br/> \n                    <b>Day/Night: </b> Night<br/>\n                    <b>Scan: </b> 0.55 km<br/>\n                    <b>Track: </b> 0.68 km<br/>\n                    <b>FRP: </b> 6.95 MW<br/>\n                    <b>Brightness: </b> 341.09 K" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 122.69641, 63.87088 ], [ 122.70405, 63.87088 ], [ 122.70405, 63.86752 ], [ 122.69641, 63.86752 ], [ 122.69641, 63.87088 ] ] ] } }
+]
+}
